@@ -14,7 +14,7 @@ keywords = ["graph", "memory", "ai", "agent", "knowledge-graph", "context-engine
 dependencies = [
     "fastapi>=0.110.0",
     "uvicorn>=0.27.0",
-    "pydantic>=2.5.0",
+    "pydantic>=2.13.4",
 ]
 
 [project.optional-dependencies]
