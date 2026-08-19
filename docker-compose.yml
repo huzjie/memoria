@@ -1,0 +1,17 @@
+version: "3.9"
+
+services:
+  memoria:
+    build: .
+    container_name: memoria
+    ports:
+      - "8000:8000"
+    environment:
+      - MEMORIA_GRAPH_BACKEND=sqlite
+      - MEMORIA_SQLITE_PATH=/data/memoria.db
+    volumes:
+      - memoria-data:/data
+    restart: unless-stopped
+
+volumes:
+  memoria-data:

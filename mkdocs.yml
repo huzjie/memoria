@@ -1,0 +1,22 @@
+site_name: memoria
+site_description: Graph-Native Context & Accountable AI Memory Infrastructure
+theme:
+  name: material
+nav:
+  - Home: README.md
+  - Getting Started: docs/getting-started.md
+  - Concepts: docs/concepts.md
+  - Ingestion: docs/ingestion.md
+  - Extraction: docs/extraction.md
+  - Memory Assets: docs/memory-assets.md
+  - Retrieval: docs/retrieval.md
+  - Accountability: docs/accountability.md
+  - Query Language: docs/query-language.md
+  - Providers: docs/providers.md
+  - API Reference: docs/api-reference.md
+  - CLI: docs/cli.md
+  - SDK: docs/sdk.md
+  - Deployment: docs/deployment.md
+  - Configuration: docs/configuration.md
+  - Security: docs/security.md
+  - FAQ: docs/faq.md

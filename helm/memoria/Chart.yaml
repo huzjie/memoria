@@ -1,0 +1,6 @@
+apiVersion: v2
+name: memoria
+description: Graph-Native Context & Accountable AI Memory Infrastructure
+type: application
+version: 0.1.0
+appVersion: "0.1.0"

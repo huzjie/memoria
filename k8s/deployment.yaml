@@ -1,0 +1,36 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: memoria
+  namespace: memoria
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: memoria
+  template:
+    metadata:
+      labels:
+        app: memoria
+    spec:
+      containers:
+        - name: memoria
+          image: ghcr.io/huzjie/memoria:latest
+          ports:
+            - containerPort: 8000
+          volumeMounts:
+            - name: config
+              mountPath: /app/config.yaml
+              subPath: config.yaml
+            - name: data
+              mountPath: /data
+          readinessProbe:
+            httpGet:
+              path: /healthz
+              port: 8000
+      volumes:
+        - name: config
+          configMap:
+            name: memoria-config
+        - name: data
+          emptyDir: {}

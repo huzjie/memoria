@@ -1,0 +1,9 @@
+{
+  "name": "@memoria/sdk",
+  "version": "0.1.0",
+  "description": "TypeScript SDK for the memoria graph-native memory API",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": { "build": "tsc" },
+  "devDependencies": { "typescript": "^5.5.3" }
+}
